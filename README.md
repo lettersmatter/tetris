@@ -1,1 +1,1 @@
-In past it was my study project, now maintaining like pet project
+In past it was my study project, now reuploaded to be pet project and maintaining for hobby
